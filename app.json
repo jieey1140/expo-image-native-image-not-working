@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "ExpoImageNativeImageNotWorking",
+    "slug": "expo-image-native-image-not-working",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      [
+        "expo-asset",
+        {
+          "assets": [
+            "./assets/timecapsule_general_148.png"
+          ]
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "16.4"
+          }
+        }
+      ]
+    ],
+    "ios": {
+      "bundleIdentifier": "com.jieey11.expo-image-native-image-not-working"
+    }
+  }
+}
